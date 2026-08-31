@@ -1,4 +1,4 @@
-# Data Science with Python Internship – Task 2
+# Data Science/ Data Analysis with Python Internship – Task 2
 
 ## Titanic Dataset Analysis
 
